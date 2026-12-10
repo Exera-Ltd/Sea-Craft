@@ -4,9 +4,14 @@
 # see the work without it being merged anywhere.
 name: Deploy preview to GitHub Pages
 
+# The push trigger is deliberately off. The preview has been taken down, and a
+# push to this branch would re-publish it: configure-pages below carries
+# `enablement: true`, so it re-enables Pages as well as redeploying. To bring
+# the preview back, either run this workflow by hand from the Actions tab, or
+# uncomment the two lines below.
 on:
-  push:
-    branches: ["claude/ecommerce-website-preview-7s21ga"]
+  # push:
+  #   branches: ["claude/ecommerce-website-preview-7s21ga"]
   workflow_dispatch:
 
 permissions:

@@ -5,23 +5,14 @@ shells, model ships, resin and island wood.
 
 ## Viewing it
 
-**Live:** https://exera-ltd.github.io/Sea-Craft/
+**The preview is not published.** It was live on GitHub Pages at
+`https://exera-ltd.github.io/Sea-Craft/` and has been taken down, so that URL no
+longer serves. Any copy of the link that is still circulating is dead.
 
-Published to GitHub Pages from this branch by `.github/workflows/pages.yml` on
-every push, so the preview updates without merging anywhere.
-
-- [https://exera-ltd.github.io/Sea-Craft/](https://exera-ltd.github.io/Sea-Craft/) — the shop, with a palette switcher at the bottom of the screen
-- [https://exera-ltd.github.io/Sea-Craft/compare.html](https://exera-ltd.github.io/Sea-Craft/compare.html) — all three palettes side by side, scrolling together
-
-Direct links for the client, switcher hidden:
-
-- [Blue &amp; grey](https://exera-ltd.github.io/Sea-Craft/?theme=client&ui=0)
-- [Blue, grey &amp; sand (recommended)](https://exera-ltd.github.io/Sea-Craft/?theme=balanced&ui=0)
-- [Lagoon &amp; driftwood](https://exera-ltd.github.io/Sea-Craft/?theme=lagoon&ui=0)
-
-The repository is private but a GitHub Pages site is not: anyone with the URL
-can open it. Both pages send `noindex, nofollow` so it will not appear in search
-results, but treat the link as shareable-but-unlisted, not confidential.
+To put it back up: Settings → Pages, then either run
+`.github/workflows/pages.yml` by hand from the Actions tab or uncomment its
+`push` trigger. The workflow still assembles the whole site; only its automatic
+trigger is switched off.
 
 Or open `index.html` straight off disk. No server, no build step, no network
 calls — the one thing that needs a server is `compare.html`, which measures the

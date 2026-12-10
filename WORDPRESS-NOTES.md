@@ -30,9 +30,10 @@ So the page ships with three palettes on identical layout, switchable live:
 | `balanced` | Blue, grey & sand | **Recommended** — same blue, warm neutral |
 | `lagoon` | Lagoon & driftwood | Greener, drawn from the reference photo |
 
-Live at https://exera-ltd.github.io/Sea-Craft/ — use the switcher at the bottom of the screen, add
-`?theme=client` / `?theme=balanced` / `?theme=lagoon` to the URL, or open
-https://exera-ltd.github.io/Sea-Craft/compare.html to see all three at once.
+The Pages preview has been taken down. Open `index.html` off disk and use the
+switcher at the bottom of the screen, add `?theme=client` / `?theme=balanced` /
+`?theme=lagoon` to the URL, or serve the folder and open `compare.html` to see
+all three at once. See the README to republish.
 
 Once the client picks, delete the two unused blocks in `assets/css/style.css`
 (section 1) and the `.pv` preview bar in section 16.
